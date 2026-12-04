@@ -41,7 +41,7 @@ Build RewardCraft AI as a Streamlit desktop-web app in Python, structured in fou
   - [x]* 3.3 Write property test for Property 2 — New profile always starts with zero balance
     - **Property 2: New profile always starts with zero balance**
     - **Validates: Requirements 1.4**
-  - [ ]* 3.4 Write unit tests for `profile_service`
+  - [x]* 3.4 Write unit tests for `profile_service`
     - Boundary names (1 char, 32 chars, 33 chars), disallowed character rejection, duplicate name rejection, demo seed idempotency (run twice → still 2 profiles), `update_profile_context` valid/invalid `goal_category`, field exceeding 300 chars → `ValidationError`, unknown `profile_id` → `NotFoundError`
     - _Requirements: 1.1, 1.4, 1.5, 1.6, 1.10, 10.1, 10.4_
 
