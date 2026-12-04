@@ -1,0 +1,52 @@
+# ---- Secrets and environment (never commit) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets*.json
+secrets.toml
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+
+# ---- SQLite databases and sidecar files (user data) ----
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# ---- Python virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Python bytecode, build output, generated files ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.log
+
+# ---- Test and tooling caches ----
+.pytest_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ---- OS and editor files ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

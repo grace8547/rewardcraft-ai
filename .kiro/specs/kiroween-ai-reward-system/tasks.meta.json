@@ -1,0 +1,412 @@
+{
+  "pbtResults": {
+    "6.2 Write property test for Property 16 — Transaction history is always in reverse-chronological order": {
+      "status": "passed",
+      "lastRunTimestamp": 1796343696343
+    }
+  },
+  "executionHistory": {
+    "1. Set up project structure, configuration, and data models": [
+      {
+        "executionId": "648e7d61-468b-48c8-a3ee-0228ea7b7ace",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795287747151
+      },
+      {
+        "executionId": "648e7d61-468b-48c8-a3ee-0228ea7b7ace",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795287749400
+      }
+    ],
+    "2.1 Write `db/schema.sql` with `CREATE TABLE IF NOT EXISTS` statements for `profile`, `task`, `reward`, `transaction`, `schema_version`, and all indexes": [
+      {
+        "executionId": "648e7d61-468b-48c8-a3ee-0228ea7b7ace",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795287752094
+      },
+      {
+        "executionId": "648e7d61-468b-48c8-a3ee-0228ea7b7ace",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795288048080
+      }
+    ],
+    "2.2 Write `db/db.py` with `get_connection()` (thread-local, WAL mode, FK enforcement, `isolation_level=None`), `execute()`, `execute_many()`, and `init_schema()`": [
+      {
+        "executionId": "648e7d61-468b-48c8-a3ee-0228ea7b7ace",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795288050531
+      },
+      {
+        "executionId": "648e7d61-468b-48c8-a3ee-0228ea7b7ace",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795288436028
+      }
+    ],
+    "2.3 Write unit test for DB rollback atomicity": [
+      {
+        "executionId": "648e7d61-468b-48c8-a3ee-0228ea7b7ace",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795288438244
+      },
+      {
+        "executionId": "648e7d61-468b-48c8-a3ee-0228ea7b7ace",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795297286446
+      }
+    ],
+    "2. Implement the database layer": [
+      {
+        "executionId": "648e7d61-468b-48c8-a3ee-0228ea7b7ace",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795297286579
+      }
+    ],
+    "3.1 Write `services/profile_service.py` implementing `list_profiles()`, `create_profile()`, `load_profile()`, `update_profile_context()`, and `seed_demo_profiles()`": [
+      {
+        "executionId": "e79b4085-2543-46e0-af2e-7b8d63e78020",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795782307874
+      },
+      {
+        "executionId": "e79b4085-2543-46e0-af2e-7b8d63e78020",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795783687171
+      }
+    ],
+    "3. Implement profile service": [
+      {
+        "executionId": "e79b4085-2543-46e0-af2e-7b8d63e78020",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795783687531
+      }
+    ],
+    "3.2 Write property test for Property 1 — Profile name validation rejects all invalid inputs": [
+      {
+        "executionId": "e79b4085-2543-46e0-af2e-7b8d63e78020",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795783697368
+      },
+      {
+        "executionId": "e79b4085-2543-46e0-af2e-7b8d63e78020",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795783701780
+      }
+    ],
+    "3.3 Write property test for Property 2 — New profile always starts with zero balance": [
+      {
+        "executionId": "e79b4085-2543-46e0-af2e-7b8d63e78020",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795783707456
+      },
+      {
+        "executionId": "e79b4085-2543-46e0-af2e-7b8d63e78020",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795783713455
+      }
+    ],
+    "3.4 Write unit tests for `profile_service`": [
+      {
+        "executionId": "e79b4085-2543-46e0-af2e-7b8d63e78020",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795783718640
+      },
+      {
+        "executionId": "e79b4085-2543-46e0-af2e-7b8d63e78020",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1795783725795
+      }
+    ],
+    "4.1 Write `services/task_service.py` implementing `list_tasks()`, `create_task()`, `update_task()`, `delete_task()`, and `complete_task()`": [
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796271833321
+      },
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280391483
+      }
+    ],
+    "4.2 Write property test for Property 3 — Task validation rejects out-of-range inputs": [
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280398473
+      },
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280403381
+      }
+    ],
+    "4.3 Write property test for Property 4 — Mutations never alter existing transaction records (task portion)": [
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280398678
+      },
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280404209
+      }
+    ],
+    "4.4 Write property test for Property 5 — Task catalog is always sorted alphabetically by name": [
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280398815
+      },
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280405012
+      }
+    ],
+    "4.5 Write property test for Property 6 — Task completion always conserves the balance": [
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280399003
+      },
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280405796
+      }
+    ],
+    "4.6 Write property test for Property 7 — Recurrence rule prevents duplicate completion within the same period": [
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280399786
+      },
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280406596
+      }
+    ],
+    "4.7 Write unit tests for `task_service`": [
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280400480
+      },
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280407378
+      }
+    ],
+    "4. Implement task service": [
+      {
+        "executionId": "d34c3166-081f-4287-962b-201713b270ec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796280406713
+      }
+    ],
+    "5.1 Write `services/reward_service.py` implementing `list_rewards()`, `create_reward()`, `update_reward()`, `delete_reward()`, and `redeem_reward()`": [
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796340580447
+      },
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342512299
+      }
+    ],
+    "5.2 Write property test for Property 3 — Reward validation rejects out-of-range inputs": [
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342518057
+      },
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342545465
+      }
+    ],
+    "5.3 Write property test for Property 4 — Mutations never alter existing transaction records (reward portion)": [
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342519470
+      },
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342542600
+      }
+    ],
+    "5.4 Write property test for Property 5 — Reward catalog is always sorted alphabetically by name": [
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342523382
+      },
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342544424
+      }
+    ],
+    "5.5 Write property test for Property 8 — Reward redemption always conserves the balance when sufficient": [
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342526264
+      },
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342537566
+      }
+    ],
+    "5.6 Write property test for Property 9 — Redemption is rejected without side-effects when balance is insufficient": [
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342528407
+      },
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342538324
+      }
+    ],
+    "5.7 Write unit tests for `reward_service`": [
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342533162
+      },
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342540916
+      }
+    ],
+    "5. Implement reward service": [
+      {
+        "executionId": "8eb33957-acca-47ce-8ac9-25b1c5b76bec",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796342539991
+      }
+    ],
+    "6.1 Write `services/transaction_service.py` implementing `get_transactions(profile_id, page, page_size)` returning `(list[Transaction], total_count)`": [
+      {
+        "executionId": "00ce958b-a602-47de-8280-2a4c2a2d223e",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796343136795
+      },
+      {
+        "executionId": "00ce958b-a602-47de-8280-2a4c2a2d223e",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796344362084
+      }
+    ],
+    "6. Implement transaction service": [
+      {
+        "executionId": "00ce958b-a602-47de-8280-2a4c2a2d223e",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796344363572
+      }
+    ],
+    "6.2 Write property test for Property 16 — Transaction history is always in reverse-chronological order": [
+      {
+        "executionId": "00ce958b-a602-47de-8280-2a4c2a2d223e",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796344370839
+      },
+      {
+        "executionId": "00ce958b-a602-47de-8280-2a4c2a2d223e",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796344381346
+      }
+    ],
+    "6.3 Write unit tests for `transaction_service`": [
+      {
+        "executionId": "00ce958b-a602-47de-8280-2a4c2a2d223e",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796344373011
+      },
+      {
+        "executionId": "00ce958b-a602-47de-8280-2a4c2a2d223e",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796344383372
+      }
+    ],
+    "7.1 Write `app.py`": [
+      {
+        "executionId": "e05e5d0e-4deb-4b1d-bfe0-e6e81a11df0f",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796345216701
+      },
+      {
+        "executionId": "e05e5d0e-4deb-4b1d-bfe0-e6e81a11df0f",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796348661246
+      }
+    ],
+    "7.2 Write `pages/profile_select.py` with a `render()` function": [
+      {
+        "executionId": "e05e5d0e-4deb-4b1d-bfe0-e6e81a11df0f",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796348664964
+      },
+      {
+        "executionId": "17112606-5bcf-4ad3-af22-7e5c69459e15",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796414488040
+      }
+    ],
+    "7.3 Write a minimal `pages/dashboard.py` with a `render()` function": [
+      {
+        "executionId": "17112606-5bcf-4ad3-af22-7e5c69459e15",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796414490786
+      },
+      {
+        "executionId": "17112606-5bcf-4ad3-af22-7e5c69459e15",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796414498562
+      }
+    ],
+    "7.4 Write `pages/history.py` with a `render()` function": [
+      {
+        "executionId": "17112606-5bcf-4ad3-af22-7e5c69459e15",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796414490956
+      },
+      {
+        "executionId": "17112606-5bcf-4ad3-af22-7e5c69459e15",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796414498755
+      }
+    ],
+    "7.5 Checkpoint — verify runnable core": [
+      {
+        "executionId": "17112606-5bcf-4ad3-af22-7e5c69459e15",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796414498886
+      },
+      {
+        "executionId": "17112606-5bcf-4ad3-af22-7e5c69459e15",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796414552328
+      }
+    ],
+    "7. Build minimal Streamlit UI (vertical slice)": [
+      {
+        "executionId": "17112606-5bcf-4ad3-af22-7e5c69459e15",
+        "chatSessionId": "sess_0c2da692-530e-44b5-a675-02659e686530",
+        "timestamp": 1796414552479
+      }
+    ]
+  }
+}
